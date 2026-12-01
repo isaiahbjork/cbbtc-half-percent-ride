@@ -1,0 +1,7 @@
+{
+  "name": "cbbtc-half-percent-ride",
+  "private": true,
+  "type": "module",
+  "description": "A paper-trading bot for make.fun's 4-hour cbBTC scalp race: full size in ten slices from the first bar, out at +0.5% or -1.5% in ten slices.",
+  "license": "MIT"
+}
